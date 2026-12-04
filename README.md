@@ -115,13 +115,6 @@ Delay metrics describe delivered frames. On-time delivery and loss rates use all
 - Frame importance is represented by a binary label, without codec dependencies or decoded video quality.
 - The original notebook uses one bitrate range. Follow-up experiments vary bitrate while keeping queue capacity and playback deadline fixed.
 
-## Remaining Work
-
-- Vary queue capacity and playback deadline.
-- Evaluate sensitivity to the A/B observation window and averaging rate.
-- Compare alternative reward weights.
-- Test longer sessions and real wireless traces.
-- Complete the final IEEE report and presentation.
 
 ## Reference
 
